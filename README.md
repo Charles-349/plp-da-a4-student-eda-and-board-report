@@ -24,7 +24,9 @@ Duka Sales: Key Insights
 - April was the strongest month, with KES 13,518,300; June was the weakest, with KES 10,903,400.
 - In-store sales generated KES 40,969,200, ahead of online and phone orders.
   
-One-Page Board Report
+## One-Page Board Report
+
+![Duka Sales Board Report](reports/duka_board_report.png)
 
 Board Summary
 
