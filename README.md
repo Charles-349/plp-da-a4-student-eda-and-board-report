@@ -30,6 +30,7 @@ Repository Contents
 - reports/duka_board_report.png — one-page Duka board report.
 - dashboard.md — dashboard link and screenshot documentation.
 - requirements.txt — Python package dependencies.
+  
 How to Run
 Install the required packages:
 
@@ -38,5 +39,6 @@ python generate_data.py
 
 
 Open student_eda.ipynb and board_report.ipynb in Jupyter Notebook or Google Colab, then run the notebook cells in order.
+
 Limitations
 The datasets are generated for learning and analysis. Results should not be interpreted as actual school or business records. Relationships in the student data are observational and do not prove that one factor causes another.
