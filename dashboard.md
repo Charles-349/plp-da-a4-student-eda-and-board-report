@@ -4,7 +4,7 @@
 Google Looker Studio
 
 ## Dashboard Link
-Pending dashboard creation.
+https://datastudio.google.com/reporting/173b02cd-fca3-4fdf-a076-be9dfb8e6cb0
 
 ## Dashboard Contents
 The dashboard will include:
