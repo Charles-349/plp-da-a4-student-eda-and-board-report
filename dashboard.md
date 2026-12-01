@@ -1,0 +1,20 @@
+# Duka Sales Dashboard
+
+## Dashboard Platform
+Google Looker Studio
+
+## Dashboard Link
+Pending dashboard creation.
+
+## Dashboard Contents
+The dashboard will include:
+- Total revenue scorecard
+- Total orders scorecard
+- Monthly revenue trend
+- Revenue by branch
+- Revenue by product
+- Revenue by sales channel
+- Interactive filters for branch, product, and sales channel
+
+## Screenshots
+Dashboard screenshots will be added after the dashboard is created.
