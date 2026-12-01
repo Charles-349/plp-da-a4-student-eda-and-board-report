@@ -18,3 +18,10 @@ The dashboard will include:
 
 ## Screenshots
 Dashboard screenshots will be added after the dashboard is created.
+## Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard overview](figures/dashboard_overview.png)
+
+### Dashboard Filters
+![Dashboard filters](figures/dashboard_filters.png)
